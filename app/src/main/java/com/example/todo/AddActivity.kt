@@ -51,7 +51,7 @@ class AddActivity : ComponentActivity() {
         saving = true
         lifecycleScope.launch {
             TaskStore.add(applicationContext, text.trim())
-            TodoWidget.render(applicationContext)
+            TodoWidget.taskAdded(applicationContext)
             finish()
         }
     }
